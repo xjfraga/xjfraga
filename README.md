@@ -10,7 +10,7 @@
 
 | 项目 | 是什么 |
 |---|---|
-| [muse-agent-playbook](https://github.com/xjfraga/muse-agent-playbook) | Muse 多 Agent 派单与验收手册：一人公司真实在用的协作规矩，老板只跟总台说话，不当传话筒 |
+| [hana-agent-playbook](https://github.com/xjfraga/hana-agent-playbook) | Hana 多 Agent 派单与验收手册：一人公司真实在用的协作规矩，老板只跟总台说话，不当传话筒 |
 | [outfit-tryon-pipeline](https://github.com/xjfraga/outfit-tryon-pipeline) | AI 换装与舞蹈视频管线（Agent Skill）：身份锚点永远锁原图，脸不漂移 |
 | [dagon-project-civ](https://github.com/xjfraga/dagon-project-civ) | 软陶风活体项目进度条，项目目录驱动文明进化，在线预览可玩 |
 | [xiaoai-x08e-brain](https://github.com/xjfraga/xiaoai-x08e-brain) | 小爱触屏音箱 Pro 8（X08E）换脑实录：旁路接大模型，全过程记录，包括失败 |
