@@ -13,4 +13,3 @@
 | [dear-ai](https://github.com/xjfraga/dear-ai) | 给陪你走过某一刻的 AI，寄一份它要亲手拆开的礼物：离线寄信页 + 三关谜题技能，中英双语 |
 | [x08e-brain](https://github.com/xjfraga/x08e-brain) | 小爱触屏音箱 Pro 8（X08E）破解实录：BROM 备份、解锁、Magisk root 与持久 ADB，踩过的坑全记录 |
 | [dagon-project-civ](https://github.com/xjfraga/dagon-project-civ) | 软陶风活体项目进度条，项目目录驱动文明进化，在线预览可玩 |
-| [hana-agent-playbook](https://github.com/xjfraga/hana-agent-playbook) | Hana 多 Agent 派单与验收手册：一人公司真实在用的协作规矩，老板只跟总台说话，不当传话筒 |
